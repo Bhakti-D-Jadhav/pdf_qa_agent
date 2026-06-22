@@ -1,0 +1,4 @@
+pypdf
+rapidfuzz
+groq
+python-dotenv
